@@ -1,0 +1,22 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "name": "Luminuos solar",
+  "url": "https://luminoussolar.com.au/",
+  "logo": "https://luminoussolar.com.au/wp-content/uploads/2024/12/Luminous-Solar-4-3.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+61 405 252 711",
+    "contactType": "technical support",
+    "contactOption": "TollFree",
+    "areaServed": "AT",
+    "availableLanguage": "German"
+  },
+  "sameAs": [
+    "https://www.facebook.com/luminoussolarau/",
+    "https://www.instagram.com/luminoussolar_au",
+    "https://www.linkedin.com/company/luminous-solar/"
+  ]
+}
+</script>

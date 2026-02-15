@@ -1,0 +1,15 @@
+<span itemscope itemtype="http://schema.org/Organization">
+  <meta itemprop="name" content="Luminuos solar "/>
+  <link itemprop="url" href="https://luminoussolar.com.au/"/>
+  <img itemprop="logo" src="https://luminoussolar.com.au/wp-content/uploads/2024/12/Luminous-Solar-4-3.png"/>
+  <span itemprop="contactPoint" itemscope itemtype="http://schema.org/ContactPoint"> 
+    <meta itemprop="telephone" content="+6-140-525-271"/>
+    <meta itemprop="contactType" content="Customer service"/>
+    <meta itemprop="contactOption" content="Toll free"/>
+    <meta itemprop="areaServed" content="AT"/>
+    <meta itemprop="availableLanguage" content="German"/>
+  </span>
+  <a itemprop="sameAs" href="https://www.facebook.com/luminoussolarau/">Facebook</a>
+  <a itemprop="sameAs" href="https://www.instagram.com/luminoussolar_au">Instagram</a>
+  <a itemprop="sameAs" href="https://www.linkedin.com/company/luminous-solar/">LinkedIn</a>
+</span>
